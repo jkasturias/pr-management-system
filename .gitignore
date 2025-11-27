@@ -1,0 +1,15 @@
+node_modules
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.env
+/.env.*
+/bootstrap/cache/*.php
+/storage/logs
+/public/hot
+/public/build
+.npm
+.idea
+.vscode
+

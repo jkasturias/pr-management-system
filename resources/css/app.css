@@ -1,0 +1,45 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. */
+/* FORCE FIX: Prevent overlap */
+.content-area {
+    margin-left: 15rem !important; /* = w-60 */
+    padding-top: 5rem !important;  /* height of header */
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 12pt;
+  }
+
+  .print-modal {
+    width: 100%;
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-modal img.logo {
+    height: 40mm;
+    width: auto;
+  }
+}
+
+
